@@ -1,0 +1,224 @@
+{
+  "batches": [
+    {
+      "key": "english",
+      "title": "English Batch",
+      "subtitle": "English Spl. (Live + VOD)",
+      "tagline": "Recorded",
+      "icon": "language",
+      "color": "#FACC15",
+      "layout": "sections",
+      "totalLectures": 528,
+      "hlsCount": 279,
+      "youtubeCount": 20,
+      "pdfCount": 229,
+      "stats": {
+        "hls": 279,
+        "youtube": 20,
+        "pdf": 229,
+        "link": 0
+      },
+      "sections": [
+        {
+          "title": "Classes (299)",
+          "count": 3
+        },
+        {
+          "title": "Notes (229)",
+          "count": 6
+        }
+      ],
+      "url": "/data/batches/english.json",
+      "batchId": "#0001",
+      "tags": [
+        "Recorded",
+        "English"
+      ],
+      "thumbnail": "https://cdn.phototourl.com/member/2026-09-03-c754f829-7a15-4d99-ab18-b8ef90f5ab56.png"
+    },
+    {
+      "key": "ctet",
+      "title": "CTET 2025 Paper 1",
+      "subtitle": "Complete CTET 2025 Paper-1 & 2 Batch",
+      "tagline": "Recorded",
+      "icon": "graduation-cap",
+      "color": "#F59E0B",
+      "layout": "tabs",
+      "totalLectures": 1317,
+      "hlsCount": 311,
+      "youtubeCount": 116,
+      "pdfCount": 886,
+      "stats": {
+        "hls": 311,
+        "youtube": 116,
+        "pdf": 886,
+        "link": 4
+      },
+      "sections": [
+        {
+          "title": "video",
+          "count": 427
+        },
+        {
+          "title": "pdf",
+          "count": 886
+        },
+        {
+          "title": "other",
+          "count": 4
+        }
+      ],
+      "url": "/data/batches/ctet.json",
+      "batchId": "#0002",
+      "tags": [
+        "Recorded",
+        "CTET",
+        "Bilingual"
+      ],
+      "thumbnail": "https://cdn.phototourl.com/member/2026-09-03-c754f829-7a15-4d99-ab18-b8ef90f5ab56.png"
+    },
+    {
+      "key": "reasoning",
+      "title": "Reasoning — Piyush Sir",
+      "subtitle": "Reasoning Spl-42 by Piyush Varshney Sir",
+      "tagline": "Recorded",
+      "icon": "brain",
+      "color": "#10B981",
+      "layout": "cards",
+      "totalLectures": 127,
+      "hlsCount": 120,
+      "youtubeCount": 7,
+      "pdfCount": 0,
+      "stats": {
+        "hls": 120,
+        "youtube": 7,
+        "pdf": 0,
+        "link": 0
+      },
+      "sections": [
+        {
+          "title": "All Lectures",
+          "count": 127
+        }
+      ],
+      "url": "/data/batches/reasoning.json",
+      "batchId": "#0003",
+      "tags": [
+        "Recorded",
+        "Reasoning",
+        "Hindi"
+      ],
+      "thumbnail": "https://cdn.phototourl.com/member/2026-09-03-c754f829-7a15-4d99-ab18-b8ef90f5ab56.png"
+    },
+    {
+      "key": "reasoning-vod",
+      "title": "Reasoning — Piyush Sir (VOD)",
+      "subtitle": "Reasoning Spl-58 VOD Lectures",
+      "tagline": "Recorded",
+      "icon": "brain",
+      "color": "#10B981",
+      "layout": "sections",
+      "totalLectures": 639,
+      "hlsCount": 236,
+      "youtubeCount": 3,
+      "pdfCount": 400,
+      "stats": {
+        "hls": 236,
+        "youtube": 3,
+        "pdf": 400,
+        "link": 0
+      },
+      "sections": [
+        {
+          "title": "Classes (239)",
+          "count": 3
+        },
+        {
+          "title": "Notes (400)",
+          "count": 3
+        }
+      ],
+      "url": "/data/batches/reasoning-vod.json",
+      "batchId": "#0004",
+      "tags": [
+        "Recorded",
+        "Reasoning",
+        "VOD"
+      ],
+      "thumbnail": "https://cdn.phototourl.com/member/2026-09-03-c754f829-7a15-4d99-ab18-b8ef90f5ab56.png"
+    },
+    {
+      "key": "math-rakesh",
+      "title": "Maths Special — Rakesh Yadav",
+      "subtitle": "Maths Spl.-36 (Pre + Mains) by Rakesh Yadav Sir",
+      "tagline": "Recorded",
+      "icon": "calculator",
+      "color": "#FACC15",
+      "layout": "sections",
+      "totalLectures": 907,
+      "hlsCount": 223,
+      "youtubeCount": 0,
+      "pdfCount": 576,
+      "stats": {
+        "hls": 223,
+        "youtube": 0,
+        "pdf": 576,
+        "link": 108
+      },
+      "sections": [
+        {
+          "title": "Classes (223)",
+          "count": 223
+        },
+        {
+          "title": "Notes (684)",
+          "count": 684
+        }
+      ],
+      "url": "/data/batches/math-rakesh.json",
+      "batchId": "#0005",
+      "tags": [
+        "Recorded",
+        "Maths",
+        "Hindi"
+      ],
+      "thumbnail": "https://cdn.phototourl.com/member/2026-09-03-c754f829-7a15-4d99-ab18-b8ef90f5ab56.png"
+    },
+    {
+      "key": "maths3",
+      "title": "Maths 3",
+      "subtitle": "Maths Spl Recorded B-35",
+      "tagline": "Recorded",
+      "icon": "calculator",
+      "color": "#F59E0B",
+      "layout": "sections",
+      "totalLectures": 594,
+      "hlsCount": 483,
+      "youtubeCount": 0,
+      "pdfCount": 73,
+      "stats": {
+        "hls": 483,
+        "youtube": 0,
+        "pdf": 73,
+        "link": 38
+      },
+      "sections": [
+        {
+          "title": "Classes (488)",
+          "count": 2
+        },
+        {
+          "title": "Notes (106)",
+          "count": 4
+        }
+      ],
+      "url": "/data/batches/maths3.json",
+      "batchId": "#0006",
+      "tags": [
+        "Recorded",
+        "Maths"
+      ],
+      "thumbnail": "https://cdn.phototourl.com/member/2026-09-03-c754f829-7a15-4d99-ab18-b8ef90f5ab56.png"
+    }
+  ]
+}
